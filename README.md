@@ -34,7 +34,7 @@ stream, never a crash. Sources are tried in weight order and de-duped by title.
 
 ## Install
 
-In Kino: **Plugins → + → Kino** and paste `xuper-plugin/kino-plugin-tvall`.
+In Kino: **Plugins ▸ Agregar plugins ▸ +** (on a TV, **Ajustes ▸ Plugins ▸ +**), and paste `xuper-plugin/kino-plugin-tvall`.
 
 ## Develop
 
